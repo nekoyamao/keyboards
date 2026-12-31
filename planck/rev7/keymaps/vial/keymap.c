@@ -122,7 +122,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_01] = LAYOUT(
     //|-----------+-----------+-----------+-----------+-----------+-----------|    |-----------+-----------+-----------+-----------+-----------+-----------|
-        TD(3)     , KC_MUTE   , LCTL(KC_W), LGUI(KC_E),LALT(KC_F4), KC_NO     ,      KC_NO     , KC_WH_L   , KC_WH_D   , KC_WH_U   , KC_WH_R   , MO(_08)   ,
+        TD(3)     , KC_MUTE   , LCTL(KC_W), LGUI(KC_E),LALT(KC_F4), KC_F5     ,      KC_NO     , KC_WH_L   , KC_WH_D   , KC_WH_U   , KC_WH_R   , MO(_08)   ,
     //|-----------+-----------+-----------+-----------+-----------+-----------|    |-----------+-----------+-----------+-----------+-----------+-----------|
         KC_10_TAB , KC_VOLU   , KC_MS_L   , LGUI(KC_D), KC_BTN1   , KC_MS_R   ,     LALT(KC_RGHT), KC_MS_L , KC_MS_D   , KC_MS_U   , KC_MS_R   , KC_NO     ,
     //|-----------+-----------+-----------+-----------+-----------+-----------|    |-----------+-----------+-----------+-----------+-----------+-----------|
@@ -921,19 +921,19 @@ layer_state_t layer_state_set_user(layer_state_t state){
 bool rgb_matrix_indicators_advanced_user(uint8_t led_min, uint8_t led_max) {
     led_t led_state = host_keyboard_led_state();
     if (led_state.scroll_lock) {
-        rgb_matrix_set_color(6, RGB_PURPLE);
+        rgb_matrix_set_color(7, RGB_PURPLE);
     }
     if (led_state.compose) {
-        rgb_matrix_set_color(6, RGB_CYAN);
+        rgb_matrix_set_color(3, RGB_CYAN);
     }
     if (led_state.kana) {
         rgb_matrix_set_color(6, RGB_PINK);
     }
     if (led_state.num_lock) {
-        rgb_matrix_set_color(6, RGB_GOLD);
+        rgb_matrix_set_color(8, RGB_GOLD);
     }
     if (led_state.caps_lock) {
-        rgb_matrix_set_color(6, RGB_RED);
+        rgb_matrix_set_color(7, RGB_RED);
     }
     return true;
 }
